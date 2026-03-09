@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <h1>🌐 Chat Rooms</h1>
+
+<input id="username" placeholder="Your name">
+<input id="room" placeholder="Room name (example: gaming)">
+
+<button onclick="createRoom()">Create Room</button>
+<button onclick="joinRoom()">Join Room</button>
+
+<p id="status"></p>
+
+<div id="chat" style="display:none">
+
+<div id="messages"></div>
+
+<input id="msg" placeholder="Type message">
+<button onclick="sendMsg()">Send</button>
+
+</div>
+
+<script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
